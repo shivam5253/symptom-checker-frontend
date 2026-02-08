@@ -23,7 +23,8 @@ function App() {
 
     try {
       const response = await axios.post(
-        "http://localhost:8080/api/symptoms",
+        
+       "https://symptom-checker-backend-6.onrender.com/api/symptoms",
         { symptoms }
       );
 
